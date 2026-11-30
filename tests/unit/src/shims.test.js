@@ -11,7 +11,7 @@ describe('shims.js', () => {
 
     expect(stdout)
       .toMatchInlineSnapshot(`
-        "Download and install: node@26.13.0
+        "Download and install: node@26.13.1
         [ '-v' ]"
       `);
   });
@@ -26,7 +26,7 @@ describe('shims.js', () => {
 
     expect(stdout)
       .toMatchInlineSnapshot(`
-        "Download and install: npm@12.2.2
+        "Download and install: npm@12.2.3
         [ '-v' ]"
       `);
   });
