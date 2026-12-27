@@ -33,4 +33,5 @@ const config = defineConfig({
   }
 });
 
+/* eslint-disable-next-line import-x/no-unused-modules */
 export default config;
